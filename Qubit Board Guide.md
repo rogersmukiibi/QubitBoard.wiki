@@ -17,7 +17,7 @@ This is Qubit Board's main menu.
 It provides links to a tutorial video, the source code, and this manual.
 It also includes several example circuits that demonstrate common quantum algorithms, experiments, and circuits.
 
-    You can dismiss this overlay by clicking "Edit Circuit", pressing the Escape key, or clicking anywhere outside of the overlay.
+You can dismiss this overlay by clicking "Edit Circuit", pressing the Escape key, or clicking anywhere outside of the overlay.
 
 # The Circuit Editing Area
 
